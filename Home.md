@@ -1,4 +1,4 @@
 ## Seiten in dieser Wiki
-[Mitarbeiter](https://github.com/janetschel/drag-master/wiki/Teamvorstellung)
+[Mitarbeiter](https://github.com/janetschel/drag-king/wiki/Teamvorstellung)
 
-[Schritte des Workflows](https://github.com/janetschel/drag-master/wiki/Workflow)
+[Schritte des Workflows](https://github.com/janetschel/drag-king/wiki/Workflow)
